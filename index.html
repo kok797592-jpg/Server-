@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Server Maintenance</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #000;
+      color: #FFD700; /* Gold */
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      flex-direction: column;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      text-shadow: 0 0 8px rgba(255, 215, 0, 0.6);
+    }
+    p {
+      font-size: 1.1rem;
+      max-width: 400px;
+      line-height: 1.6;
+    }
+    .container {
+      animation: fadeIn 2s ease;
+    }
+    .image {
+      margin: 20px 0;
+    }
+    .image img {
+      max-width: 180px;
+      filter: drop-shadow(0 0 15px rgba(255,215,0,0.7));
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="image">
+      <img src="https://cdn-icons-png.flaticon.com/512/595/595067.png" alt="Maintenance">
+    </div>
+    <h1>Server Under Maintenance</h1>
+    <p>
+      Our servers are currently down for scheduled maintenance.<br>
+      We’ll be back shortly. Thank you for your patience.
+    </p>
+  </div>
+</body>
+</html>
